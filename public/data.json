@@ -1,0 +1,249 @@
+{
+  "perfil": {
+    "nombre": "Cristian Fabián Casa",
+    "titulo": "Técnico Reparador de PC | Soporte Informático",
+    "resumen": "Técnico reparador de PC (FAGDUT, Rosario) con más de 8 años de experiencia independiente en mantenimiento, armado y soporte de equipos informáticos, redes y asistencia remota. Complemento esta base con formación en desarrollo web full stack (UTN), orientado a brindar soluciones técnicas rápidas y confiables.",
+    "ubicacion": "Villa Constitución, Santa Fe",
+    "email": "ccris.-@live.com",
+    "telefono": "03400-15661967",
+    "whatsapp": "5493400661967"
+  },
+  "servicios": [
+    {
+      "id": "mantenimiento",
+      "titulo": "Mantenimiento preventivo y correctivo",
+      "descripcion": "Limpieza interna, diagnóstico de fallas, optimización de rendimiento en equipos de escritorio y notebooks."
+    },
+    {
+      "id": "pasta-termica",
+      "titulo": "Cambio de pasta térmica",
+      "descripcion": "Reemplazo de pasta térmica en CPU y GPU para reducir temperaturas y evitar throttling."
+    },
+    {
+      "id": "armado-pc",
+      "titulo": "Armado de PC a medida",
+      "descripcion": "Asesoramiento y armado de equipos desde cero según necesidad y presupuesto del cliente."
+    },
+    {
+      "id": "diagnostico",
+      "titulo": "Diagnóstico técnico",
+      "descripcion": "Detección de fallas de hardware y software mediante herramientas de diagnóstico especializadas."
+    },
+    {
+      "id": "soporte-remoto",
+      "titulo": "Soporte remoto",
+      "descripcion": "Asistencia técnica a distancia mediante AnyDesk y TeamViewer para resolución ágil de incidentes."
+    },
+    {
+      "id": "domicilio",
+      "titulo": "Servicio a domicilio",
+      "descripcion": "Instalación, reparación y mantenimiento en el lugar del cliente."
+    },
+    {
+      "id": "redes",
+      "titulo": "Instalación de redes",
+      "descripcion": "Cableado estructurado, configuración de routers y switches, resolución de problemas de conectividad."
+    },
+    {
+      "id": "servicios-informaticos",
+      "titulo": "Servicios informáticos generales",
+      "descripcion": "Instalación de sistemas operativos, software, backups y asesoramiento general en informática."
+    }
+  ],
+  "trabajos": [
+    {
+      "id": 1,
+      "titulo": "Mantenimiento General PC GAMER.",
+      "categoria": "mantenimiento",
+      "descripcion": "Mantenimiento completo a gabinete, placa de video, fuente. \r\nReemplazo pasta termica GPU Y CPU.\r\nEquipo funiconando correctamente, temperaturas adecuadas.",
+      "imagenes": [
+        "/uploads/trabajo-1785101731211-631374.jpg",
+        "/uploads/trabajo-1785101731213-281607.jpg",
+        "/uploads/trabajo-1785101731214-678524.jpg",
+        "/uploads/trabajo-1785101731215-969693.jpg",
+        "/uploads/trabajo-1785101731216-47478.jpg",
+        "/uploads/trabajo-1785101731217-787674.jpg",
+        "/uploads/trabajo-1785101731218-856890.jpg",
+        "/uploads/trabajo-1785101731218-417082.jpg",
+        "/uploads/trabajo-1785101731219-36959.jpg",
+        "/uploads/trabajo-1785101731219-820947.jpg",
+        "/uploads/trabajo-1785101731220-441435.jpg",
+        "/uploads/trabajo-1785101731221-637435.jpg",
+        "/uploads/trabajo-1785101731222-923651.jpg",
+        "/uploads/trabajo-1785101731222-342565.jpg",
+        "/uploads/trabajo-1785101731222-831498.jpg",
+        "/uploads/trabajo-1785101731223-49072.jpg"
+      ]
+    },
+    {
+      "id": 2,
+      "titulo": "Mantenimiento General PC GAMER.",
+      "categoria": "mantenimiento",
+      "descripcion": "Mantenimiento completo a gabinete, placa de video, fuente. \r\nReemplazo pasta termica GPU Y CPU.\r\nEquipo funiconando correctamente, temperaturas adecuadas.",
+      "imagenes": [
+        "/uploads/trabajo-1785102731355-142710.jpg",
+        "/uploads/trabajo-1785102731356-46882.jpg",
+        "/uploads/trabajo-1785102731356-578858.jpg",
+        "/uploads/trabajo-1785102731357-318669.jpg",
+        "/uploads/trabajo-1785102731357-544417.jpg",
+        "/uploads/trabajo-1785102731358-379413.jpg",
+        "/uploads/trabajo-1785102731358-168057.jpg",
+        "/uploads/trabajo-1785102731358-677041.jpg",
+        "/uploads/trabajo-1785102731359-949340.jpg",
+        "/uploads/trabajo-1785102731359-937005.jpg",
+        "/uploads/trabajo-1785102731360-817640.jpg"
+      ]
+    },
+    {
+      "id": 3,
+      "titulo": "Mantenimiento General PC GAMER.",
+      "categoria": "mantenimiento",
+      "descripcion": "Mantenimiento completo a gabinete, placa de video, fuente. \r\nReemplazo pasta termica GPU Y CPU.\r\nEquipo funiconando correctamente, temperaturas adecuadas.",
+      "imagenes": [
+        "/uploads/trabajo-1785102769052-962559.jpg",
+        "/uploads/trabajo-1785102769053-517312.jpg",
+        "/uploads/trabajo-1785102769053-653539.jpg",
+        "/uploads/trabajo-1785102769054-481933.jpg",
+        "/uploads/trabajo-1785102769054-405436.jpg",
+        "/uploads/trabajo-1785102769054-175079.jpg",
+        "/uploads/trabajo-1785102769055-329180.jpg",
+        "/uploads/trabajo-1785102769055-736961.jpg",
+        "/uploads/trabajo-1785102769056-545917.jpg",
+        "/uploads/trabajo-1785102769056-469536.jpg",
+        "/uploads/trabajo-1785102769056-10133.jpg",
+        "/uploads/trabajo-1785102769065-996108.jpg",
+        "/uploads/trabajo-1785102769066-997651.jpg",
+        "/uploads/trabajo-1785102769066-623385.jpg",
+        "/uploads/trabajo-1785102769066-807362.jpg"
+      ]
+    },
+    {
+      "id": 4,
+      "titulo": "Mantenimiento CONSOLA PLAY 3",
+      "categoria": "mantenimiento",
+      "descripcion": "Mantenimiento completo carcasa, fuuente de alimentacion , CPU Y GPU.\r\nReemplazo pasta termica.\r\nEquipo funiconando correctamente, temperaturas adecuadas.",
+      "imagenes": [
+        "/uploads/trabajo-1785102830532-915986.jpg",
+        "/uploads/trabajo-1785102830540-681696.jpg",
+        "/uploads/trabajo-1785102830541-61967.jpg",
+        "/uploads/trabajo-1785102830541-718228.jpg",
+        "/uploads/trabajo-1785102830542-870479.jpg",
+        "/uploads/trabajo-1785102830542-401586.jpg",
+        "/uploads/trabajo-1785102830542-471801.jpg"
+      ]
+    },
+    {
+      "id": 5,
+      "titulo": "Mantenimiento General PC GAMER.",
+      "categoria": "mantenimiento",
+      "descripcion": "Mantenimiento completo a gabinete, placa de video, fuente. \r\nReemplazo pasta termica GPU Y CPU.\r\nEquipo funiconando correctamente, temperaturas adecuadas.",
+      "imagenes": [
+        "/uploads/trabajo-1785102847861-856857.jpg",
+        "/uploads/trabajo-1785102847861-914683.jpg",
+        "/uploads/trabajo-1785102847869-807123.jpg",
+        "/uploads/trabajo-1785102847870-295726.jpg",
+        "/uploads/trabajo-1785102847870-80972.jpg",
+        "/uploads/trabajo-1785102847871-361830.jpg",
+        "/uploads/trabajo-1785102847871-275323.jpg",
+        "/uploads/trabajo-1785102847871-822262.jpg",
+        "/uploads/trabajo-1785102847872-492687.jpg",
+        "/uploads/trabajo-1785102847872-513218.jpg",
+        "/uploads/trabajo-1785102847872-39955.jpg",
+        "/uploads/trabajo-1785102847873-965660.jpg",
+        "/uploads/trabajo-1785102847873-556559.jpg"
+      ]
+    },
+    {
+      "id": 6,
+      "titulo": "Mantenimiento General PC GAMER.",
+      "categoria": "mantenimiento",
+      "descripcion": "Mantenimiento completo a gabinete, placa de video, fuente. \r\nReemplazo pasta termica GPU Y CPU.\r\nEquipo funiconando correctamente, temperaturas adecuadas.",
+      "imagenes": [
+        "/uploads/trabajo-1785102878648-915725.jpg",
+        "/uploads/trabajo-1785102878649-583247.jpg",
+        "/uploads/trabajo-1785102878656-528244.jpg",
+        "/uploads/trabajo-1785102878657-54864.jpg",
+        "/uploads/trabajo-1785102878657-19645.jpg",
+        "/uploads/trabajo-1785102878657-116292.jpg",
+        "/uploads/trabajo-1785102878658-181569.jpg",
+        "/uploads/trabajo-1785102878658-949259.jpg",
+        "/uploads/trabajo-1785102878659-642315.jpg",
+        "/uploads/trabajo-1785102878659-394705.jpg",
+        "/uploads/trabajo-1785102878659-476735.jpg",
+        "/uploads/trabajo-1785102878660-996750.jpg",
+        "/uploads/trabajo-1785102878660-5355.jpg",
+        "/uploads/trabajo-1785102878660-879128.jpg"
+      ]
+    },
+    {
+      "id": 7,
+      "titulo": "Mantenimiento Nootbook",
+      "categoria": "mantenimiento",
+      "descripcion": "Mantenimiento completo, cambio de disco HDD por SSD.\r\nReemplazo pasta termica.\r\nInstalacion de Sistema, drivers, programas bases, paquete de Office completo.\r\nEquipo funiconando correctamente, temperaturas adecuadas.",
+      "imagenes": [
+        "/uploads/trabajo-1785102947841-967222.jpg",
+        "/uploads/trabajo-1785102947841-13898.jpg",
+        "/uploads/trabajo-1785102947842-687149.jpg",
+        "/uploads/trabajo-1785102947842-631641.jpg",
+        "/uploads/trabajo-1785102947843-173081.jpg",
+        "/uploads/trabajo-1785102947843-314705.jpg",
+        "/uploads/trabajo-1785102947844-959505.jpg",
+        "/uploads/trabajo-1785102947844-606666.jpg",
+        "/uploads/trabajo-1785102947844-230855.jpg",
+        "/uploads/trabajo-1785102947845-425636.jpg",
+        "/uploads/trabajo-1785102947845-490538.jpg"
+      ]
+    },
+    {
+      "id": 8,
+      "titulo": "Mantenimiento General PC GAMER.",
+      "categoria": "mantenimiento",
+      "descripcion": "Mantenimiento completo a gabinete, placa de video, fuente. \r\nReemplazo pasta termica GPU Y CPU.\r\nEquipo funiconando correctamente, temperaturas adecuadas.",
+      "imagenes": [
+        "/uploads/trabajo-1785102968870-962701.jpg",
+        "/uploads/trabajo-1785102968871-647974.jpg",
+        "/uploads/trabajo-1785102968871-465904.jpg",
+        "/uploads/trabajo-1785102968872-403285.jpg",
+        "/uploads/trabajo-1785102968872-26951.jpg",
+        "/uploads/trabajo-1785102968880-192503.jpg",
+        "/uploads/trabajo-1785102968880-829662.jpg",
+        "/uploads/trabajo-1785102968880-194388.jpg",
+        "/uploads/trabajo-1785102968881-143324.jpg",
+        "/uploads/trabajo-1785102968881-799377.jpg",
+        "/uploads/trabajo-1785102968882-98685.jpg",
+        "/uploads/trabajo-1785102968882-988697.jpg",
+        "/uploads/trabajo-1785102968883-973688.jpg"
+      ]
+    },
+    {
+      "id": 9,
+      "titulo": "Reparacion Nootbook.",
+      "categoria": "mantenimiento",
+      "descripcion": "Reparacion de bisagras de pantalla, mantenimiento, cambio de disco HDD por SSD.\r\nReinstalacion de Sistema, programas, drivers, paquete Office completo.\r\nEquipo reparado, y funcionando correctamente.",
+      "imagenes": [
+        "/uploads/trabajo-1785103049648-818009.jpg",
+        "/uploads/trabajo-1785103049648-143908.jpg",
+        "/uploads/trabajo-1785103049649-795499.jpg",
+        "/uploads/trabajo-1785103049649-44329.jpg"
+      ]
+    },
+    {
+      "id": 10,
+      "titulo": "Mantenimiento General Nootbook.",
+      "categoria": "mantenimiento",
+      "descripcion": "Mantenimiento completo, limpieza, cambio de HDD por SSD.\r\nReemplazo pasta termica GPU Y CPU.\r\nReinstalacion de sistema, programas bases, paquete Office completo.\r\nEquipo funiconando correctamente, temperaturas adecuadas.",
+      "imagenes": [
+        "/uploads/trabajo-1785103126937-357340.jpg",
+        "/uploads/trabajo-1785103126938-854575.jpg",
+        "/uploads/trabajo-1785103126946-664885.jpg",
+        "/uploads/trabajo-1785103126946-143766.jpg",
+        "/uploads/trabajo-1785103126947-372370.jpg",
+        "/uploads/trabajo-1785103126948-231857.jpg",
+        "/uploads/trabajo-1785103126948-570333.jpg",
+        "/uploads/trabajo-1785103126948-697325.jpg",
+        "/uploads/trabajo-1785103126949-722673.jpg",
+        "/uploads/trabajo-1785103126949-465230.jpg"
+      ]
+    }
+  ]
+}
