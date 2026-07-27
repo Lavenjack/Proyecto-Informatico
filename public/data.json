@@ -244,6 +244,20 @@
         "/uploads/trabajo-1785103126949-722673.jpg",
         "/uploads/trabajo-1785103126949-465230.jpg"
       ]
+    },
+    {
+      "id": 11,
+      "titulo": "Armado Salon Curso Mecanografia Tribunales",
+      "categoria": "redes",
+      "descripcion": "Se reestructuro todo el salon, acomodaron las pcs en distintos puestos, se hicieron los cables de red nuevos, se acomodo el switch.",
+      "imagenes": [
+        "/uploads/trabajo-1785166224826-352259.jpg",
+        "/uploads/trabajo-1785166224828-955234.jpg",
+        "/uploads/trabajo-1785166224833-858072.jpg",
+        "/uploads/trabajo-1785166224836-498944.jpg",
+        "/uploads/trabajo-1785166224839-106687.jpg",
+        "/uploads/trabajo-1785166224841-648343.jpg"
+      ]
     }
   ]
 }
